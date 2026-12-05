@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 5-12-2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -60,8 +60,8 @@
 
 ## Output:
 <img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/fad0e44c-72dd-4354-b972-53b0f1f732f4" />
-### Name: 
-### Register Number:
+### Name: AZIMATHUL MARLIYA
+### Register Number: 26018986
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
